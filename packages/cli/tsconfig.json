@@ -1,0 +1,4 @@
+{
+  "extends": "@haydenbleasel/typescript-config/cli.json",
+  "include": ["src/**/*.ts"]
+}

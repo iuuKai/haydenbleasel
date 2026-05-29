@@ -1,0 +1,45 @@
+{
+  "name": "haydenbleasel",
+  "version": "1.0.2",
+  "description": "My personal CLI",
+  "keywords": [
+    "cli",
+    "command",
+    "haydenbleasel",
+    "interface",
+    "line"
+  ],
+  "homepage": "https://www.haydenbleasel.com/",
+  "bugs": {
+    "url": "https://github.com/haydenbleasel/haydenbleasel/issues"
+  },
+  "license": "MIT",
+  "author": "Hayden Bleasel <hello@haydenbleasel.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haydenbleasel/haydenbleasel.git"
+  },
+  "bin": {
+    "haydenbleasel": "dist/index.js"
+  },
+  "files": [
+    "config",
+    "dist",
+    "README.md"
+  ],
+  "type": "module",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "tsup",
+    "types": "tsgo --noEmit",
+    "test": "bun test",
+    "test:coverage": "bun test --coverage"
+  },
+  "devDependencies": {
+    "@haydenbleasel/typescript-config": "workspace:*",
+    "@types/node": "^25.6.2"
+  }
+}
